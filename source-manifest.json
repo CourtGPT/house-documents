@@ -1,0 +1,13 @@
+{
+  "status": "planned",
+  "sourceAuthority": "United States House of Representatives / GovInfo",
+  "sourceCatalogUrl": "https://www.govinfo.gov/bulkdata",
+  "candidateCollections": ["BILLS", "STATUTE", "USCODE"],
+  "documentTypes": ["bills", "resolutions", "amendments", "roll-call-votes", "committee-reports"],
+  "requiredBeforeAutomation": [
+    "Select one authoritative bulk/catalog endpoint for each document type",
+    "Verify archive layout and stable document identifiers",
+    "Record the applicable public-domain/provenance terms",
+    "Add a fixture from each selected XML schema"
+  ]
+}

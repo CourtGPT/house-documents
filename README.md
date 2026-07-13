@@ -6,6 +6,10 @@ Scraper and archive for US House of Representatives XML documents including bill
 
 This repository maintains a structured archive of House legislative documents in their original XML format, sourced from official House of Representatives publications.
 
+## Automation status
+
+Automation is intentionally not enabled yet. The repository currently contains documentation but no verified document catalog/feed, archive layout, parser, or checked-in XML fixtures. `source-manifest.json` records the official-source candidates and the readiness requirements. The updater will be enabled only after a stable authoritative endpoint, document identifiers, provenance terms, and representative XML fixtures are verified; the informational `xml.house.gov` landing page is not treated as a live document feed.
+
 ## Data Sources
 
 - **Primary**: [xml.house.gov](https://xml.house.gov)
